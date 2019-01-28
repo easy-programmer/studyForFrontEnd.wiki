@@ -1,0 +1,35 @@
+## 1. 환경 설정
+
+Visual Studio Code 설치 https://code.visualstudio.com/  
+Node JS 설치 https://nodejs.org/en/download/  
+Chrome vue.js devtools 설치 
+*** 크롬 개발자도구에 확장프로그램으로 vue 개발자도구를 제공
+
+### 1.1 Visual Studio Code 실행
+1) 터미널 실행 ( Visual Studio Code > 보기 > 통합터미널 )
+
+#### 참고
+* Visual Studio Code 단축키 https://demun.github.io/vscode-tutorial/shortcuts/  
+* Visual Studio Code > '확장' 기능을 통해 편의기능 사용 가능  
+
+## 2. Git 연동
+로컬 Workspace > Git bash 실행
+
+```
+$ git config --global user.name "계정명"
+$ git config --global user.email "등록한 이메일 주소"
+```
+
+### 2.1 Git Repository 생성 > url 
+```
+$ git init
+$ git remote add origin "https://github.com/easy-programmer/studyForES6.git"
+```
+
+### 2.2 Git Commit & Push
+Visual Studio Code 에서 Git Repository 소스 관리 가능  
+- Commit 
+- Push  
+참고
+* http://ccambo.gitlab.io/2017/07/09/VSCODE-VSCode%EC%97%90-Git-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0/  
+* http://gomcine.tistory.com/entry/VS-Code%EC%97%90-Git-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0-Windows?category=624630  
