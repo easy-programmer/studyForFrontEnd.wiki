@@ -1,7 +1,7 @@
 ## 1. 환경 설정
 
 Visual Studio Code 설치 https://code.visualstudio.com/  
-Node JS 설치 https://nodejs.org/en/download/  
+Git 설치 https://git-scm.com/download/win  
 Chrome vue.js devtools 설치 
 *** 크롬 개발자도구에 확장프로그램으로 vue 개발자도구를 제공
 
@@ -11,6 +11,8 @@ Chrome vue.js devtools 설치
 #### 참고
 * Visual Studio Code 단축키 https://demun.github.io/vscode-tutorial/shortcuts/  
 * Visual Studio Code > '확장' 기능을 통해 편의기능 사용 가능  
+1) 한국어 메뉴 사용 원할 시, "Korean Language Pack for Visual Studio Code" 설치  
+2) Javascript 결과 바로바로 확인 원할 시, "Quokka.js" 설치  
 
 ## 2. Git 연동
 로컬 Workspace > Git bash 실행
