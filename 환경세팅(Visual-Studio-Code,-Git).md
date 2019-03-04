@@ -25,7 +25,7 @@ $ git config --global user.email "등록한 이메일 주소"
 ### 2.1 Git Repository 생성 > url 
 ```
 $ git init
-$ git remote add origin "https://github.com/easy-programmer/studyForES6.git"
+$ git remote add origin "https://github.com/easy-programmer/studyForFrontEnd.git"
 ```
 
 ### 2.2 Git Commit & Push
