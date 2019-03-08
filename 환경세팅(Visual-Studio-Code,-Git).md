@@ -1,8 +1,8 @@
 ## 1. 환경 설정
 
-ㄱ) Visual Studio Code 설치 https://code.visualstudio.com/  
-ㄴ) Git 설치 https://git-scm.com/download/win  
-ㄷ) Chrome vue.js devtools 설치 - _크롬 개발자도구에 확장프로그램으로 vue 개발자도구를 제공_
+ㄱ) (필수) Visual Studio Code 설치 https://code.visualstudio.com/  
+ㄴ) (필수) Git 설치 https://git-scm.com/download/win  
+ㄷ) (옵션) Chrome vue.js devtools 설치 - _크롬 개발자도구에 확장프로그램으로 vue 개발자도구를 제공_
 
 ### 1.1 Visual Studio Code 실행
 ㄱ) 터미널 실행 ( Visual Studio Code > 보기 > 통합터미널 )
