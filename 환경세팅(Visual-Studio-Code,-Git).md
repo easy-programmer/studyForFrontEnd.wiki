@@ -7,7 +7,7 @@
 ### 1.1 Visual Studio Code 실행
 ㄱ) 터미널 실행 ( Visual Studio Code > 보기 > 통합터미널 )
 
-#### 참고
+#### [참고]
 * Visual Studio Code 단축키 https://demun.github.io/vscode-tutorial/shortcuts/  
 * Visual Studio Code > '확장' 기능을 통해 편의기능 사용 가능  
 ㄱ) 한국어 메뉴 사용 원할 시, "Korean Language Pack for Visual Studio Code" 설치  
@@ -31,6 +31,7 @@ $ git remote add origin "https://github.com/easy-programmer/studyForFrontEnd.git
 Visual Studio Code 에서 Git Repository 소스 관리 가능  
 - Commit 
 - Push  
-참고
-* http://ccambo.gitlab.io/2017/07/09/VSCODE-VSCode%EC%97%90-Git-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0/  
-* http://gomcine.tistory.com/entry/VS-Code%EC%97%90-Git-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0-Windows?category=624630  
+
+#### [참고]  
+http://ccambo.gitlab.io/2017/07/09/VSCODE-VSCode%EC%97%90-Git-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0/  
+http://gomcine.tistory.com/entry/VS-Code%EC%97%90-Git-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0-Windows?category=624630  
